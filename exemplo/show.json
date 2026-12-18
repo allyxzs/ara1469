@@ -1,0 +1,49 @@
+{
+  "title": "One Night, Whole Sky",
+  "audience": "families",
+  "words_per_minute": 130,
+  "scenes": [
+    {
+      "title": "Lights Down",
+      "visual": "dome fade to Milky Way",
+      "narration_words": 260,
+      "music": "ambient pads",
+      "pause_sec": 30
+    },
+    {
+      "title": "Our Neighborhood",
+      "visual": "solar system fly-out",
+      "narration_words": 520,
+      "music": "strings",
+      "pause_sec": 15
+    },
+    {
+      "title": "Moon Phases",
+      "visual": "lunar cycle timelapse",
+      "narration_words": 390,
+      "music": "piano",
+      "pause_sec": 20
+    },
+    {
+      "title": "Deep Sky",
+      "visual": "nebula zoom M42",
+      "narration_words": 650,
+      "music": "choir swell",
+      "pause_sec": 20
+    },
+    {
+      "title": "Exoplanets",
+      "visual": "transit animation",
+      "narration_words": 455,
+      "music": "synth pulse",
+      "pause_sec": 15
+    },
+    {
+      "title": "Finale: Dawn",
+      "visual": "sunrise over horizon",
+      "narration_words": 325,
+      "music": "full theme",
+      "pause_sec": 40
+    }
+  ]
+}
